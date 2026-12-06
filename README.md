@@ -1,14 +1,6 @@
 <h1 align="center">Pakon Invert</h1>
 
 <p align="center">
-  <b>Turns film negatives into finished pictures.</b><br>
-  Open a folder of negatives photographed with a camera or scanned on another scanner: the app finds each frame,
-  inverts it and exports JPEGs and TIFFs. Under the hood it uses Kodak's Ansel pipeline from OpenPakon, so your
-  scans come out exactly as the original Pakon software would make them.<br>
-  Free. For Mac and Windows.
-</p>
-
-<p align="center">
   <a href="https://github.com/jorshhh/open-pakon-invert/releases/latest/download/Pakon-Invert.dmg"><b>⬇ Mac</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/jorshhh/open-pakon-invert/releases/latest/download/Pakon-Invert-Setup.exe"><b>⬇ Windows</b></a>
@@ -19,9 +11,10 @@
 
 ## What is this?
 
-Turning a colour negative into a good positive is hard: the orange film base, the colour shifts, every roll a
-little different. The Kodak Pakon F-135 film scanner was famous for getting it right, with colour that photo labs
-trusted.
+  <b>Turns film negatives into finished pictures.</b><br><br>
+  Open a folder of negatives photographed with a camera or scanned on another scanner: the app finds each frame,
+  inverts it and exports JPEGs and TIFFs. Under the hood it uses Kodak's Ansel pipeline from OpenPakon, so your
+  scans come out exactly as the original Pakon software would make them.<br>
 
 **Pakon Invert** brings that colour to negatives you've digitised another way. Open a folder of scans, check the
 framing, adjust if you like, and export pictures ready to share or edit.
