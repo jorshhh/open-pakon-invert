@@ -1,12 +1,55 @@
-# Pakon Invert
+<h1 align="center">Pakon Invert</h1>
 
-Inverts colour and black-and-white negatives: camera photos of film, other scanners' DNGs and 16-bit TIFFs,
-and a Pakon's own planar raws, with the Pakon colour engine of [open-pakon](https://github.com/jorshhh/open-pakon).
+<p align="center">
+  <b>Turn your film negatives into finished pictures, with the Pakon's own colour.</b><br>
+  Photographed your negatives with a camera, or scanned them on another scanner?
+  Pakon Invert turns them into positives the way a Kodak Pakon would.<br>
+  Free. For Mac and Windows.
+</p>
 
-**Download** the latest release: `Pakon-Invert.dmg` (macOS 12 or later, Apple silicon and Intel) or
-`Pakon-Invert-Setup.exe` (Windows 10 or 11, 64-bit). Both update themselves when a new release is published.
+<p align="center">
+  <a href="https://github.com/jorshhh/open-pakon-invert/releases/latest/download/Pakon-Invert.dmg"><b>⬇ Mac</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/jorshhh/open-pakon-invert/releases/latest/download/Pakon-Invert-Setup.exe"><b>⬇ Windows</b></a>
+  <br>macOS 12 or later (Apple silicon and Intel) · Windows 10 or 11 (64-bit)
+</p>
 
-This repository holds the releases only. The source is in open-pakon, under
-[`apps/invert`](https://github.com/jorshhh/open-pakon/tree/main/apps/invert); report problems there.
+![Pakon Invert's Frames step: a roll of eight frames, with a box around the picture being framed](images/invert.png)
+
+## What is this?
+
+Turning a colour negative into a good positive is hard: the orange film base, the colour shifts, every roll a
+little different. The Kodak Pakon F-135 film scanner was famous for getting it right, with colour that photo labs
+trusted.
+
+**Pakon Invert** brings that colour to negatives you've digitised another way. Open a folder of scans, check the
+framing, adjust if you like, and export pictures ready to share or edit.
+
+It comes from [OpenPakon](https://github.com/jorshhh/open-pakon), the free app for the Pakon scanner itself.
+It's an independent project, not made or supported by Kodak.
+
+## What it opens
+
+- **Camera photos of negatives**: the raw files from your camera (Nikon, Sony, Canon, Fujifilm, DNG and more).
+- **Other film scanners**: raw DNGs or 16-bit TIFFs.
+- **A Pakon's own files**: planar RAWs saved without colour correction.
+
+## How it works
+
+1. **Open** a folder of scans.
+2. **Frames**: each picture is found and straightened for you. Move, resize or turn any box you want.
+3. **Adjust**: choose the colour, then fine-tune white balance and colour for one frame or the whole roll.
+4. **Export**: pick the frames and save them as JPEGs to share, or 16-bit TIFFs to edit.
+
+Your work is saved beside the scans, so opening the folder again picks up where you left off.
+
+## Good to know
+
+- **Updates itself.** When a new version is out, the app offers it.
+- **Your choice on reports.** The app asks once whether to send crash reports and usage statistics, and you can
+  change your mind in Settings. Your photos and file names are never sent.
+- **Problems or ideas?** Tell us in [OpenPakon's issues](https://github.com/jorshhh/open-pakon/issues).
+
+---
 
 Unofficial, independent software. Not affiliated with or endorsed by Kodak or Pakon.
